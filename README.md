@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1D3A,55:123B7A,100:F5C518&text=AIRBNB%20INSIGHTS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=48%2C900%20Listings%20%7C%20Pricing%20%26%20Host%20Analysis&descAlignY=62&descSize=17&descColor=ffffff" width="100%" />
+
 # 🏠 Airbnb Insights — Power BI Dashboard
 
 **Analysis of ~48,900 Airbnb listings: market presence, property types, pricing, and host behaviour across neighbourhoods.**
