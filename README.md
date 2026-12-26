@@ -1,5 +1,14 @@
-## Airbnb Power BI Dashboard – README
-# 📌 Project Overview
+# 🏠 Airbnb Insights — Power BI Dashboard
+
+**Analysis of ~48,900 Airbnb listings: market presence, property types, pricing, and host behaviour across neighbourhoods.**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-302b63?style=for-the-badge)
+
+---
+
+## 📌 Project Overview
+
 This Power BI project provides a detailed analysis of Airbnb listings to uncover patterns in market presence, property types, pricing, and host behavior. Interactive visualizations help users explore data dynamically across various dimensions such as location, room type, and host profiles.
 
 The dashboard is structured into four analytical themes: Overview, Property Analysis, Pricing Analysis, and Host Analysis, enabling a holistic understanding of Airbnb’s operational landscape.
@@ -90,16 +99,15 @@ Entire homes have the highest average price, and listings with 100–200 reviews
 
 Hosts like Michael and David stand out with the highest number of reviews, reflecting strong engagement and trust. Overall, the dashboard highlights key trends in location, pricing, property type, and host performance.
 
-### 📸 Dashboard Preview
+## 📁 Repository Structure
 
-![Airbnb Dashboard Screenshot](INSIGHTS.PNG)
+| File | Description |
+|---|---|
+| `AIRBNB ANALYSIS.pbix` | Power BI dashboard (4 pages: Overview, Property, Pricing, Host Analysis) |
 
-![Dashboard Screenshot](AIRBNB%2001.PNG)
+> Dashboard screenshots are available in my [portfolio](https://bucolic-bavarois-e06cf7.netlify.app).
 
-![Dashboard Screenshot](AIRBNB%2002.PNG)
+---
 
-![Dashboard Screenshot](AIRBNB%2003.PNG)
-
-
-
-
+**Author:** Jagan Ambati — Junior Data Analyst
+🌐 [Portfolio](https://bucolic-bavarois-e06cf7.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/ambati-jagan2002/)
